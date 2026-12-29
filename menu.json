@@ -1,0 +1,52 @@
+[
+  {
+    "id": "mf0",
+    "name": "Chicken Dum Biryani",
+    "desc": "Slow-cooked chicken, saffron basmati rice, caramelised onions and fresh mint.",
+    "price": 299,
+    "veg": false,
+    "color": 0,
+    "photo": "./biryani.webp",
+    "available": true
+  },
+  {
+    "id": "mf1",
+    "name": "Veg Manchurian",
+    "desc": "Crisp vegetable bites tossed in a tangy chilli garlic sauce with spring onions.",
+    "price": 179,
+    "veg": true,
+    "color": 1,
+    "photo": "./manchurian.webp",
+    "available": true
+  },
+  {
+    "id": "mf2",
+    "name": "Veg Pulao",
+    "desc": "Fragrant basmati rice with garden vegetables, cashews and whole spices.",
+    "price": 199,
+    "veg": true,
+    "color": 2,
+    "photo": "./pulao.webp",
+    "available": true
+  },
+  {
+    "id": "mf3",
+    "name": "Chicken 65",
+    "desc": "Crunchy chicken bites with curry leaves, green chillies and a squeeze of lime.",
+    "price": 229,
+    "veg": false,
+    "color": 3,
+    "photo": "./chicken.webp",
+    "available": true
+  },
+  {
+    "id": "mf4",
+    "name": "Paneer Butter Masala",
+    "desc": "Soft paneer in a smooth tomato and cashew gravy, finished with cream.",
+    "price": 249,
+    "veg": true,
+    "color": 4,
+    "photo": "./paneer.webp",
+    "available": true
+  }
+]
